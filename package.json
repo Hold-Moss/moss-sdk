@@ -1,0 +1,46 @@
+{
+  "name": "@holdmoss/sdk",
+  "version": "0.1.0",
+  "description": "Launch, trade and read moss coins on Solana. The launchpad built for what happens after bond.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js", "require": "./dist/index.cjs" }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/Hold-Moss/moss-sdk.git" },
+  "homepage": "https://holdmoss.fun/docs",
+  "bugs": { "url": "https://github.com/Hold-Moss/moss-sdk/issues" },
+  "keywords": ["solana", "moss", "launchpad", "bonding-curve", "meteora", "memecoin", "sdk"],
+  "scripts": {
+    "build": "tsup",
+    "prepare": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run test/unit",
+    "test:devnet": "vitest run test/devnet",
+    "test:local": "vitest run test/local",
+    "assets": "node scripts/assets.mjs",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "@meteora-ag/cp-amm-sdk": "^1.5.1",
+    "@meteora-ag/dynamic-bonding-curve-sdk": "^2.0.1",
+    "@solana/spl-token": "^0.4.15",
+    "bn.js": "^5.2.5"
+  },
+  "peerDependencies": { "@solana/web3.js": "^1.95.0" },
+  "devDependencies": {
+    "@solana/web3.js": "^1.99.0",
+    "@types/bn.js": "^5.2.0",
+    "@types/node": "^22.0.0",
+    "tsup": "^8.5.0",
+    "tsx": "^4.23.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.0"
+  }
+}
