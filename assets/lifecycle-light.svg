@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img">
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><rect x="10" y="10" width="1.6" height="1.6" fill="rgba(10,20,14,0.07)"/></pattern>
+  <clipPath id="card"><rect width="1280" height="300" rx="22"/></clipPath>
+  <style>
+    .tw { animation: tw 3.2s ease-in-out infinite; } @keyframes tw { 0%, 100% { opacity: 1 } 50% { opacity: 0.25 } }
+    .run { animation: run 1.6s linear infinite; } @keyframes run { to { stroke-dashoffset: -22 } }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    @media (prefers-reduced-motion: reduce) { .tw, .run { animation: none } }
+  </style>
+</defs>
+<g clip-path="url(#card)">
+  <rect width="1280" height="300" fill="#f4f5f2"/>
+  <rect width="1280" height="300" fill="url(#dots)"/>
+  
+  <rect x="76" y="51" width="6" height="6" fill="#0c9f52"/><text class="mono" x="90" y="58" font-size="11" letter-spacing="1.6" fill="#0c9f52">LIFE OF A COIN</text>
+  <line class="run" x1="84" y1="103" x2="1090" y2="103" stroke="#0c9f52" stroke-width="4" stroke-dasharray="4 7" opacity="0.6"/>
+  
+    <rect x="76" y="94" width="18" height="18" fill="#ffffff" stroke="#0c9f52"/><rect class="tw" style="animation-delay:0s" x="81" y="99" width="8" height="8" fill="#0c9f52"/>
+    <text class="mono" x="76" y="146" font-size="11" letter-spacing="1.6" fill="#0c9f52">01 · LAUNCH</text>
+    <text x="76" y="188" font-size="32" font-weight="600" letter-spacing="-1.4" fill="#0d1410">1 tx</text>
+    <text x="76" y="214" font-size="13.5" fill="#5d665f">you sign, with a new mint key</text>
+    <rect x="76" y="232" width="122.10000000000001" height="28" rx="8" fill="#ffffff" stroke="#cdd3cc"/><text class="mono" x="87" y="251" font-size="12" fill="#0d1410">moss.launch()</text>
+    <rect x="358" y="94" width="18" height="18" fill="#ffffff" stroke="#0c9f52"/><rect class="tw" style="animation-delay:0.5s" x="363" y="99" width="8" height="8" fill="#0c9f52"/>
+    <text class="mono" x="358" y="146" font-size="11" letter-spacing="1.6" fill="#0c9f52">02 · CURVE</text>
+    <text x="358" y="188" font-size="32" font-weight="600" letter-spacing="-1.4" fill="#0d1410">30 → 420</text>
+    <text x="358" y="214" font-size="13.5" fill="#5d665f">SOL market cap · fee 50% → 1%</text>
+    <rect x="358" y="232" width="206.8" height="28" rx="8" fill="#ffffff" stroke="#cdd3cc"/><text class="mono" x="369" y="251" font-size="12" fill="#0d1410">moss.buy() · moss.sell()</text>
+    <rect x="640" y="94" width="18" height="18" fill="#ffffff" stroke="#0c9f52"/><rect class="tw" style="animation-delay:1s" x="645" y="99" width="8" height="8" fill="#0c9f52"/>
+    <text class="mono" x="640" y="146" font-size="11" letter-spacing="1.6" fill="#0c9f52">03 · BOND</text>
+    <text x="640" y="188" font-size="32" font-weight="600" letter-spacing="-1.4" fill="#0d1410">88.58 SOL</text>
+    <text x="640" y="214" font-size="13.5" fill="#5d665f">of buys fills the curve</text>
+    <rect x="640" y="232" width="145.2" height="28" rx="8" fill="#ffffff" stroke="#cdd3cc"/><text class="mono" x="651" y="251" font-size="12" fill="#0d1410">quote.fillsCurve</text>
+    <rect x="922" y="94" width="18" height="18" fill="#ffffff" stroke="#0c9f52"/><rect class="tw" style="animation-delay:1.5s" x="927" y="99" width="8" height="8" fill="#0c9f52"/>
+    <text class="mono" x="922" y="146" font-size="11" letter-spacing="1.6" fill="#0c9f52">04 · POOL</text>
+    <text x="922" y="188" font-size="32" font-weight="600" letter-spacing="-1.4" fill="#0d1410">6% → 1%</text>
+    <text x="922" y="214" font-size="13.5" fill="#5d665f">locked for good · fees 80 / 20</text>
+    <rect x="922" y="232" width="183.70000000000002" height="28" rx="8" fill="#ffffff" stroke="#cdd3cc"/><text class="mono" x="933" y="251" font-size="12" fill="#0d1410">same calls, new venue</text>
+</g>
+<rect x="0.5" y="0.5" width="1279" height="299" rx="21.5" fill="none" stroke="#dfe3dd"/>
+</svg>

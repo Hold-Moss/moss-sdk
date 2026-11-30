@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 330" width="1280" height="330" role="img">
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><rect x="10" y="10" width="1.6" height="1.6" fill="rgba(10,20,14,0.07)"/></pattern>
+  <clipPath id="card"><rect width="1280" height="330" rx="22"/></clipPath>
+  <style>
+    .tw { animation: tw 3.2s ease-in-out infinite; } @keyframes tw { 0%, 100% { opacity: 1 } 50% { opacity: 0.25 } }
+    .run { animation: run 1.6s linear infinite; } @keyframes run { to { stroke-dashoffset: -22 } }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    @media (prefers-reduced-motion: reduce) { .tw, .run { animation: none } }
+  </style>
+</defs>
+<g clip-path="url(#card)">
+  <rect width="1280" height="330" fill="#f4f5f2"/>
+  <rect width="1280" height="330" fill="url(#dots)"/>
+  
+  <rect x="76" y="41" width="6" height="6" fill="#0c9f52"/><text class="mono" x="90" y="48" font-size="11" letter-spacing="1.6" fill="#0c9f52">AFTER BOND</text>
+  <text x="76" y="80" font-size="15" font-weight="600" fill="#0d1410">Bond shield: pool fee fades as price climbs</text>
+  <path d="M76,96 H85 V98.5 H94 V101 H103 V106 H112 V108.5 H121 V111 H130 V116 H139 V118.5 H148 V121 H157 V123.5 H166 V126 H175 V128.5 H184 V133.5 H193 V136 H202 V138.5 H211 V141 H220 V143.5 H229 V146 H238 V148.5 H247 V151 H256 V153.5 H265 V156 H274 V158.5 H283 V161 H292 V163.5 H301 V166 H310 V168.5 H319 V171 H328 V171 H337 V173.5 H346 V176 H355 V178.5 H364 V181 H373 V183.5 H382 V186 H391 V188.5 H400 V188.5 H409 V191 H418 V193.5 H427 V196 H436 V198.5 H445 V198.5 H454 V201 H463 V203.5 H472 V206 H481 V208.5 H490 V208.5 H499 V211 H508 V213.5 H517 V216 H526 V216 H535 V218.5 H544 V221 H553 V221 H562 V221 H571 V221 H580 V221 H589 V221 H598 V221 H607 V221 H616 V221 V246 H76 Z" fill="rgba(12,159,82,0.10)"/><path d="M76,96 H85 V98.5 H94 V101 H103 V106 H112 V108.5 H121 V111 H130 V116 H139 V118.5 H148 V121 H157 V123.5 H166 V126 H175 V128.5 H184 V133.5 H193 V136 H202 V138.5 H211 V141 H220 V143.5 H229 V146 H238 V148.5 H247 V151 H256 V153.5 H265 V156 H274 V158.5 H283 V161 H292 V163.5 H301 V166 H310 V168.5 H319 V171 H328 V171 H337 V173.5 H346 V176 H355 V178.5 H364 V181 H373 V183.5 H382 V186 H391 V188.5 H400 V188.5 H409 V191 H418 V193.5 H427 V196 H436 V198.5 H445 V198.5 H454 V201 H463 V203.5 H472 V206 H481 V208.5 H490 V208.5 H499 V211 H508 V213.5 H517 V216 H526 V216 H535 V218.5 H544 V221 H553 V221 H562 V221 H571 V221 H580 V221 H589 V221 H598 V221 H607 V221 H616 V221" fill="none" stroke="#0c9f52" stroke-width="2.5"/>
+  <line x1="76" x2="616" y1="246" y2="246" stroke="#cdd3cc"/>
+  <text class="mono" x="76" y="266" font-size="11" text-anchor="start" fill="#5d665f">1× · 6%</text><text class="mono" x="231.17" y="266" font-size="11" text-anchor="middle" fill="#5d665f">2× · 4%</text><text class="mono" x="386.34" y="266" font-size="11" text-anchor="middle" fill="#5d665f">3× · 2.4%</text><text class="mono" x="541.52" y="266" font-size="11" text-anchor="middle" fill="#5d665f">4× · 1%</text>
+  <text x="76" y="294" font-size="12.5" fill="#5d665f">Dumping the bond is the expensive trade. Back to 1% at 4× the bond price, or after 72 hours.</text>
+  <text x="690" y="80" font-size="15" font-weight="600" fill="#0d1410">Where the fees go</text>
+  <text x="690" y="108" font-size="12.5" font-weight="600" fill="#5d665f">Trades on the curve</text><rect x="690" y="118" width="366.08" height="48" rx="10" fill="#0c9f52" /><text class="mono" x="702" y="140" font-size="15" font-weight="600" fill="#f4f5f2">holders</text><text x="702" y="156" font-size="11" fill="#f4f5f2" opacity="0.8">everything after the protocol cut</text><rect x="1060.08" y="118" width="78.24" height="48" rx="10" fill="#cdd3cc" /><text class="mono" x="1072.08" y="140" font-size="15" font-weight="600" fill="#0d1410">cut</text><text x="1072.08" y="156" font-size="11" fill="#0d1410" opacity="0.8">Meteora</text><rect x="1142.32" y="118" width="57.68" height="48" rx="10" fill="none" stroke="#cdd3cc" stroke-dasharray="4 4"/><text class="mono" x="1154.32" y="140" font-size="15" font-weight="600" fill="#5d665f">0%</text><text x="1154.32" y="156" font-size="11" fill="#5d665f" opacity="0.8">dev</text>
+  <text x="690" y="196" font-size="12.5" font-weight="600" fill="#5d665f">Trades in the locked pool</text><rect x="690" y="206" width="407.2" height="48" rx="10" fill="#0c9f52" /><text class="mono" x="702" y="228" font-size="15" font-weight="600" fill="#f4f5f2">80%</text><text x="702" y="244" font-size="11" fill="#f4f5f2" opacity="0.8">holders, paid in SOL</text><rect x="1101.2" y="206" width="98.8" height="48" rx="10" fill="#0d1410" /><text class="mono" x="1113.2" y="228" font-size="15" font-weight="600" fill="#f4f5f2">20%</text><text x="1113.2" y="244" font-size="11" fill="#f4f5f2" opacity="0.8">dev</text>
+  <text x="690" y="294" font-size="12.5" fill="#5d665f">100% of liquidity is locked at bond. Nobody can withdraw it, including moss.</text>
+</g>
+<rect x="0.5" y="0.5" width="1279" height="329" rx="21.5" fill="none" stroke="#dfe3dd"/>
+</svg>
